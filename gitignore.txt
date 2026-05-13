@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml     ← this is where API keys / Stripe keys go
+__pycache__/
+*.pyc
+.venv/
+*.csv                       ← don't accidentally commit user data
+*.xlsx
+.DS_Store
